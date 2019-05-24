@@ -15,7 +15,7 @@ This program currently is being used to test run the sound card and will be even
    - Needs mathematical verification from Dr. Frohne, am unsure if running FFT correctly.
    - Plots need labels
 
-
+***
 ### libraries_list.txt
 Simple text file with plain text list of needed python modules. Not up to date and likely to be removed thanks to addition of setup.sh
 
