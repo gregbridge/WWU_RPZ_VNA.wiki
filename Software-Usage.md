@@ -1,7 +1,7 @@
 # Usage
 
 After following all of the necessary steps, you should have your Pi ready to go.
-In its current state, the software consists of config.py and sigRecTest.py (_likely to be renamed_).
+In its current state, the software consists of config.py and sigRecTest.py (_likely to be renamed_). Make sure the Microphone Sensitivity is set AS LOW AS POSSIBLE. Increasing it will induce clipping into your data cause you many headaches debugging your messy data.
 
 
 ### Config.py 
