@@ -33,3 +33,9 @@ These branches will be merged and instructions on how to load only the Python co
 ***
 ## 3. Install Python3 and necessary modules
 
+
+
+
+
+
+[ALSA config commands](https://learn.adafruit.com/usb-audio-cards-with-a-raspberry-pi/updating-alsa-config)
