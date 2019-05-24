@@ -25,4 +25,11 @@ These may take a while to run. Once it has finished running, enter the command `
 
 These detailed with reference from sources [1](https://learn.sparkfun.com/tutorials/raspberry-pi-3-starter-kit-hookup-guide#getting-an-os) & [2](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all#i2c-on-pi)
 ***
+## 2. Clone in Code from Github Repo
+
+The repository in its current state as of 5/23, has a separate branch for the Python code needed for just the Raspberry Pi. This is by intention to make cloning in the necessary Python code simple and remove the KiCAD files unnecessarily being loaded onto the Pi. 
+
+These branches will be merged and instructions on how to load only the Python code will be written here.
+***
+## 3. Install Python3 and necessary modules
 
