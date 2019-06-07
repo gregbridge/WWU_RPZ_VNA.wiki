@@ -9,6 +9,6 @@
 
 
 # Stretch Goals
+* Revise and update PCB and schematic 
 * Calibration program.
 * Program for smith chart if reflection bridge connected.
-* Revise and update PCB and schematic 
