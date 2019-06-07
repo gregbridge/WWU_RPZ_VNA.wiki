@@ -1,7 +1,7 @@
 # Known Issues
-1. Alsa Mixer Errors with PortAudio
-2. Default Microphone reset on start (maybe implement cron script)
-3.
+  - Alsa Mixer Errors with PortAudio
+  - Default Microphone reset on start (maybe implement cron script)
+  - Test Channel amplitude much lower than Reference.
 
 
 
