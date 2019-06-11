@@ -10,4 +10,4 @@ The purpose of this project was to complete the goal set out by Dr. Frohne to de
 
 ## PCB Design
 
-![](images/pcbPicture.png)
+![](images/pcb.png)
