@@ -6,7 +6,7 @@ The purpose of this project was to complete the goal set out by Dr. Frohne to de
 
 ## Schematic
 
-![](images/schematic.png)
+![](https://user-images.githubusercontent.com/28040601/59254597-5a48c180-8be5-11e9-8243-771e72e2a771.PNG)
 
 ## PCB Design
 
