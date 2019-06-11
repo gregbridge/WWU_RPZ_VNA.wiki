@@ -7,7 +7,9 @@ There are multiple steps needed for setting up your RPi-VNA (how I will be refer
 3. Install Python3 and necessary modules
    - This can be done via manual entry, running my shell script, or using a soon-to-be written PiBakery Image
 4. Configure Soundcard with ALSA drivers
-5. Run Calibration software when needed
+5. Set Microphone Sensitivity to 0
+6. Run Calibration if available
+7. Test with sigRecTest.py
 ***
 
 ## 1. Set-up Rasbian Stretch environment
@@ -52,5 +54,8 @@ Use the linked tutorial to edit your raspberry pi's default audio output to be t
 ## 5. Set Microphone Sensitivity to 0
 This is important to avoid clipping. Set the microphone's sensitivity on the desktop interface to as low as possible. I was unable to get this setting to be saved as a default but if you are able to it is a MUST.
 
-## 6. Begin testing
+## 6. Run Calibration if available
+A calibration program is not yet available.
+
+## 7. Run sigRecTest.py
 A good program to run initially to verify a proper installation is sigRecTest.py. 
