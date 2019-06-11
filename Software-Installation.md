@@ -24,18 +24,33 @@ These may take a while to run. Once it has finished running, enter the command `
 `sudo raspi-config`. This will open up the Raspberry Pi's config interface. Using the arrow keys, navigate to `5 Interfacing options` and on `P5` select `yes` to enable it and `yes` when asked about automatic kernel loading.
 
 These detailed with reference from sources [1](https://learn.sparkfun.com/tutorials/raspberry-pi-3-starter-kit-hookup-guide#getting-an-os) & [2](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all#i2c-on-pi)
-***
+
+Note: The code used in this project assumes the si5351a is at the default i2c address. If you are not using that address please change the software accordingly.
+
 ## 2. Clone in Code from Github Repo
 
-The repository in its current state as of 5/23, has a separate branch for the Python code needed for just the Raspberry Pi. This is by intention to make cloning in the necessary Python code simple and remove the KiCAD files unnecessarily being loaded onto the Pi. 
+Cloning in the repository to your raspberry pi will give you access to all of the necessary python code. However, if you are not wanting the KiCAD files to take space on your raspberry pi, consider doing a([sparse checkout](https://github.community/t5/How-to-use-Git-and-GitHub/How-can-I-download-a-specific-folder-from-a-GitHub-repo/td-p/88). A tutorial is linked for your reference.
 
-These branches will be merged and instructions on how to load only the Python code will be written here.
-***
 ## 3. Install Python3 and necessary modules
+It is recommended you update python3 to the latest version.
+
+Within the Python folder is a shell script to install the necessary python modules for this project. Making this script executable and running it will assume yes for installation and run. If you want to run ```pip3``` by hand, here is a list of the python modules that need to be installed:
+--Numpy
+--Matplotlib
+--RPI.GPIO
+--[adafruit-blinka](https://learn.adafruit.com/circuitpython-on-raspberrypi-linux/installing-circuitpython-on-raspberry-pi#install-python-libraries-3-10)
+--[Adafruit-circuitpython-si5351](https://learn.adafruit.com/adafruit-si5351-clock-generator-breakout/circuitpython#python-installation-of-si5351-library-5-6)
+--libffi-dev
+--libffi6
+--sounddevice
 
 
+## 4. Configure ALSA to recognize your sound card
+Use the linked tutorial to edit your raspberry pi's default audio output to be the sound card. [ALSA config commands](https://learn.adafruit.com/usb-audio-cards-with-a-raspberry-pi/updating-alsa-config)
 
 
+## 5. Set Microphone Sensitivity to 0
+This is important to avoid clipping. Set the microphone's sensitivity on the desktop interface to as low as possible. I was unable to get this setting to be saved as a default but if you are able to it is a MUST.
 
-
-[ALSA config commands](https://learn.adafruit.com/usb-audio-cards-with-a-raspberry-pi/updating-alsa-config)
+## 6. Begin testing
+A good program to run initially to verify a proper installation is sigRecTest.py. 
