@@ -6,6 +6,10 @@ The purpose of this project was to complete the goal set out by Dr. Frohne to de
 
 ![](https://user-images.githubusercontent.com/28040601/59260620-d3014b00-8bf0-11e9-9dea-4712871c6a3a.jpg)
 
+***
+# Version 1 Schematics
+The PCB and schematic need tweaking as additional resistors were added and an error was found in the low pass filter capacitor values. Two 180 ohm resistors were added to the buffer op amps to prevent a clipping issue found in physical development. Last update 6/11.
+
 ## Schematic
 This project uses the same low-pass filter and switching design as the Version 5.0 boards. However the layout is different and there is the addition of buffer amplifiers to help with impedance matching between the filter and sound card.
 ![](https://user-images.githubusercontent.com/28040601/59254604-5c128500-8be5-11e9-9599-405c7b959787.PNG)
