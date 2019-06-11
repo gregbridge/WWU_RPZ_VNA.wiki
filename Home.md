@@ -6,7 +6,7 @@ The purpose of this project was to complete the goal set out by Dr. Frohne to de
 
 ## Schematic
 
-![](https://github.com/gregbridge/WWU_RPZ_VNA/wiki/schematicPicture.png)
+![](schematicPicture.png)
 
 ## PCB Design
 
