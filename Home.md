@@ -4,6 +4,8 @@ This repository is for anyone wanting to build a cheap and effective Vector Netw
 ## Abstract
 The purpose of this project was to complete the goal set out by Dr. Frohne to develop an affordable and accessible VNA. Previous models were burdened by limited data transfer rates between a micro controller and computer. My design aims to alleviate this issues and increase the accessibility of the VNA as a whole by replacing the computer + Ti board setup with a Raspberry Pi Zero and accompanying circuit board (commonly referred to as Hats). The goal was to lay the ground work for future development of features and create a good low cost VNA framework.
 
+![](https://user-images.githubusercontent.com/28040601/59260620-d3014b00-8bf0-11e9-9dea-4712871c6a3a.jpg)
+
 ## Schematic
 This project uses the same low-pass filter and switching design as the Version 5.0 boards. However the layout is different and there is the addition of buffer amplifiers to help with impedance matching between the filter and sound card.
 ![](https://user-images.githubusercontent.com/28040601/59254604-5c128500-8be5-11e9-9599-405c7b959787.PNG)
