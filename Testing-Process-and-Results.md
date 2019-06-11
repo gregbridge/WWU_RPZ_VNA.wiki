@@ -8,7 +8,7 @@ The LM2904 op-amp had a critical flaw that, despite being rail to rail, it clipp
 
 ## Time Plots
 
-With these issues fixed, the Raspberry Pi was finally in an operating state where the full signal could be read in by the sound card. Testing the time domain data with different load configurations is key to understanding what is happening, as the Bode Plots could vary in output thanks to mathematical errors. It was also discovered that an internal capacitor within the sound card had a long delay when charging and switching millisecond delays needed to be introduced to get a full signal reading. The resulting plots are shown below:
+With these issues fixed, the Raspberry Pi was finally in an operating state where the full signal could be read in by the sound card. Testing the time domain data with different load configurations is key to understanding what is happening, as the Bode Plots could vary in output thanks to mathematical errors. The known load used was a 30 dB attenuator. It was also discovered that an internal capacitor within the sound card had a long delay when charging and switching millisecond delays needed to be introduced to get a full signal reading. The resulting plots are shown below:
 ### Plots with Short
 ![Time Response with Short](https://github.com/gregbridge/WWU_RPZ_VNA/blob/master/test_results/timeShortREF.png)
 ![](https://github.com/gregbridge/WWU_RPZ_VNA/blob/master/test_results/timeShortTEST.png)
@@ -29,5 +29,22 @@ This function gave a great read out and idea of the effectiveness of the sound c
 ![Sweep Plot](https://github.com/gregbridge/WWU_RPZ_VNA/blob/master/test_results/timeOpenSweep.png)
 
 ## Transfer Function
-The transfer function program is being held back by the 
+The transfer function program is being held back by the the ongoing error with ALSA interrupting the sweeping process. It works almost as if every time it records data at a new frequency, the raspberry pi picks a number out of 100 and randomly decides to have the error. This has blocked me from creating graphs of 100 points or more, however I was able to upgrade from the previous 10 points to 30 points. The following bode plots are across the range of 1 MHz to 1.1 MHz and this was done to try pulling more consistent values. Once the Alsa error can be solved, enough data points can be plotted to better filter out the noise.
+
+### Ten point plot - With Load
 ![](https://github.com/gregbridge/WWU_RPZ_VNA/blob/master/test_results/LoadMag.png)
+![](https://github.com/gregbridge/WWU_RPZ_VNA/blob/master/test_results/LoadPhase.png)
+
+### Thirty pt. Plot - Short
+![](https://github.com/gregbridge/WWU_RPZ_VNA/blob/master/test_results/tfShortMag30.png)
+![](https://github.com/gregbridge/WWU_RPZ_VNA/blob/master/test_results/tfShortPhase30.png)
+
+### Thirty pt. Plot - Load
+![](https://github.com/gregbridge/WWU_RPZ_VNA/blob/master/test_results/tfLoadMag30.png)
+![](https://github.com/gregbridge/WWU_RPZ_VNA/blob/master/test_results/tfLoadPhase30.png)
+### Thirty pt. Plot - Open
+![](https://github.com/gregbridge/WWU_RPZ_VNA/blob/master/test_results/tfOpenMag30.png)
+![](https://github.com/gregbridge/WWU_RPZ_VNA/blob/master/test_results/tfOpenPhase30.png)
+
+## Conclusion
+With the errors present, it is hard to come to a final verdict on the effectiveness of the bode plot. It currently is very susceptible to noise as evidenced by the bode plots however there appears to be good isolation between the two channels based on the time plots. Determining the cause for the steep loss of voltage for load and short tests would be critical in determining this project's viability, A calibration program would combat this effect however it may not be able to compensate enough for larger loads. This project met many but not all of it's intended goals and gives a good starting point for future development.
