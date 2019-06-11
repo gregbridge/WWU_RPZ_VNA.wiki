@@ -12,7 +12,7 @@ This program has two primary features. Plot the voltages read in by the sound ca
 
 For no frequency sweeping: `python3 sigRecTest.py` 
 
-Plot with frequency sweep: `python3 sigRecTest.py -s`
+Plot with frequency sweep: `python3 sigRecTest.py -s 1`
 
 * Known Issues
    - Does not accept running sound card sample rate at 96 ksps, highest known sample rate is 48 ksps.
