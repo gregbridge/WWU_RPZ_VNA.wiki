@@ -27,7 +27,7 @@ These may take a while to run. Once it has finished running, enter the command `
 
 These detailed with reference from sources [1](https://learn.sparkfun.com/tutorials/raspberry-pi-3-starter-kit-hookup-guide#getting-an-os) & [2](https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial/all#i2c-on-pi)
 
-Note: The code used in this project assumes the si5351a is at the default i2c address. If you are not using that address please change the software accordingly.
+Note: The code used in this project assumes the si5351a is at the default i2c address. If you are not using that address please change the software accordingly. It also depends on the circuit python library developed for the [si5351a by Adafruit](https://learn.adafruit.com/adafruit-si5351-clock-generator-breakout/circuitpython) which have good code examples.
 
 ## 2. Clone in Code from Github Repo
 
